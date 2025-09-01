@@ -5,7 +5,20 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "prisma"
+  ],
+  "scripts": {
+    "build": "tsc --build"
+  },
   "packageManager": "pnpm@10.4.1",
+  "devDependencies": {
+    "@types/node": "^20.19.9",
+    "@workspace/typescript-config": "workspace:*"
+  },
   "dependencies": {
     "@prisma/client": "6.15.0",
     "prisma": "^6.15.0"
